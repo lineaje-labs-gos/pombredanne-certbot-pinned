@@ -11,7 +11,7 @@ that provides a version of cerbot with all its pinned dependencies as they would
 
 setup(
     name = 'certbot-pinned',
-    version = '0.17.0',
+    version = "0.17.0+lineaje.1",
     author = "Philippe Ombredanne for nexB Inc.",
     author_email = "pom@nexb.com",
     description = "certbot metapackage with pinned dependency versions",
@@ -95,7 +95,7 @@ setup(
         # (potentially unreleased) Certbot package.
         'letsencrypt==0.7.0',
         'certbot==0.17.0',
-        'acme==0.17.0',
+        'acme>=0.40.1',
         'certbot-apache==0.17.0',
         'certbot-nginx==0.17.0',
     ]
